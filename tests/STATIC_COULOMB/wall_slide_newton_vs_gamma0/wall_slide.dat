@@ -1,0 +1,19 @@
+variant = face
+level = 3
+k = 1
+E = 1000000
+nu = 0.3
+friction = 0.2
+gamma_0 = 1
+theta = -1
+tol_newton = 0
+tol_newton_rel = 1e-06
+tol_picard = 0
+tol_picard_rel = 1e-08
+picard_newton_check = 1
+gamma_absolute = 0
+max_newton = 40
+max_picard = 60
+max_newton_fail_streak = 1
+# figure: gamma_0 = 1e-6 ... 1e6 (level 5 from 1e-4), theta = -1, 0, 1, k = 1, 2, level = 3 and 5; a key repeated later overrides the earlier value
+# run from this folder: <diskpp build>/apps/static_coulomb_v2/wall_slide_v2 wall_slide.dat
