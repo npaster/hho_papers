@@ -1,0 +1,22 @@
+variant = face
+level = 6
+k = 1
+E = 10000
+nu = 0.2
+friction = 0.5
+gamma_0 = 100
+gamma_s_0 = 100
+theta = 0
+tol_newton = 0
+tol_newton_rel = 1e-06
+tol_picard = 0
+tol_picard_rel = 1e-08
+picard_newton_check = 1
+gamma_absolute = 0
+max_newton = 40
+max_picard = 60
+max_newton_fail_streak = 1
+newton_cold_start = 1
+write_cell_dofs = 1
+contact_face_degree = k+1
+# run from this folder: <diskpp build>/apps/static_coulomb_v2/sinum62_v2 stick_slip_k1.dat

@@ -1,0 +1,18 @@
+variant = face
+level = 5
+k = 1
+E = 1000
+nu = 0.3
+friction = 0.8
+gamma_0 = 1
+theta = -1
+tol_newton = 0
+tol_newton_rel = 1e-06
+tol_picard = 0
+tol_picard_rel = 1e-08
+picard_newton_check = 1
+gamma_absolute = 0
+max_newton = 40
+max_picard = 60
+max_newton_fail_streak = 1
+# run from this folder: <diskpp build>/apps/static_coulomb_v2/coulomb3d_bostanhan block_3d.dat
